@@ -1,0 +1,31 @@
+id,yon,eski,yeni,neden
+277,kargo,1,0,A: kargo ucreti fiyat yonune ait
+303,kargo,1,0,A: kargo ucreti fiyat yonune ait
+314,kargo,1,0,A: kargo ucreti fiyat yonune ait
+490,kargo,1,0,A: kargo ucreti fiyat yonune ait
+331,kargo,2,0,A: kargo ucreti fiyat yonune ait
+331,fiyat,0,2,A: 'kargo ucreti cok yuksek' -> fiyat olumsuz
+642,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1001,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1031,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1051,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1057,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1069,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1078,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1132,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1167,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1250,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1278,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1314,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1349,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1352,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1385,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1386,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1395,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1415,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1419,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1435,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1438,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1448,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1518,satici,1,0,B: hedefsiz tesekkur satici degerlendirmesi degil
+1087,kargo,1,3,C: degerlendirmesiz teslim suresi notr
